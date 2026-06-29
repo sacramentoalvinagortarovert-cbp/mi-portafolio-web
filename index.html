@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Encabezado y Navegación (HTML5 Semántico) -->
+    <header>
+        <h1>Mi Portafolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <!-- Accesibilidad: Atributo 'alt' descriptivo obligatorio -->
+            <img src="https://via.placeholder.com/150" alt="Fotografía de perfil profesional del autor del portafolio">
+            <p>¡Hola! Soy un desarrollador en crecimiento. He creado este sitio web utilizando HTML, CSS y JavaScript para mostrar mis habilidades y proyectos recientes.</p>
+        </section>
+
+        <!-- Sección de Proyectos -->
+        <section id="proyectos">
+            <h2>Mis Proyectos</h2>
+            <div class="contenedor-proyectos">
+                <div class="tarjeta-proyecto">
+                    <h3>Proyecto 1</h3>
+                    <p>Descripción breve del primer proyecto que desarrollé.</p>
+                </div>
+                <div class="tarjeta-proyecto">
+                    <h3>Proyecto 2</h3>
+                    <p>Descripción breve del segundo proyecto que desarrollé.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto e Interactividad -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Haz clic en el siguiente botón para saludar o iniciar una colaboración.</p>
+            <!-- Este botón activará la interactividad de JavaScript -->
+            <button id="boton-saludo">¡Saludar!</button>
+            <p id="mensaje-saludo" class="oculto"></p>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 - Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Enlace al archivo de JavaScript (al final para optimizar carga) -->
+    <script src="script.js"></script>
+</body>
+</html>
